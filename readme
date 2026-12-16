@@ -1,0 +1,36 @@
+
+# Rijks Werkplekreserveringssysteem
+
+## Beschrijving
+
+Een objectgeoriënteerde Java-applicatie waarmee
+medewerkers werkplekken, vergaderruimtes en
+parkeerplaatsen kunnen reserveren.
+
+## Functionaliteiten
+
+- Medewerkers beheren
+- Kantoorlocaties bekijken
+- Werkplekken reserveren
+- Vergaderruimtes reserveren
+- Parkeerplaatsen reserveren
+- Reserveringen annuleren
+- Dubbele reserveringen voorkomen
+- Faciliteiten beheren
+
+## Technieken
+
+- Java 21
+- Visual Studio Code
+- Apache Maven
+- Git
+- GitHub Desktop
+- MySQL (gepland)
+
+## Objectgeoriënteerde principes
+
+- Inheritance
+- Polymorfisme
+- Encapsulation
+- Abstraction
+
